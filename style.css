@@ -290,13 +290,21 @@ input:focus, select:focus {
 /* Анімована шкарпетка */
 .flying-sock {
   position: fixed;
-  width: 90px;
-  height: 90px;
+  left: 0;
+  top: 0;
+  width: 96px;
+  height: 96px;
   object-fit: contain;
-  z-index: 999;
+  z-index: 9999;
   pointer-events: none;
-  filter: drop-shadow(0 0 16px gold);
-  transition: all 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+  filter: drop-shadow(0 0 18px gold);
+  opacity: 0;
+  transform: translate3d(0, 0, 0) scale(0.7) rotate(0deg);
+  transition: transform 1.15s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+}
+
+.flying-sock.active {
+  opacity: 1;
 }
 
 /* Екран перемоги */
