@@ -32,7 +32,7 @@ const translations = {
     winTitle: '«Доббі вільний!»',
     btnPlayAgain: 'Зіграти ще раз 🔄',
     saving: '⏳ Записуємо подвиг у Книгу Гоґвортсу...',
-    savedOk: '✅ Ваш результат успішно записано в Google Таблицю!',
+    savedOk: '✅ Ваш результат успішно записано!',
     savedLocal: '⚠️ Результат збережено локально (вкажіть URL Apps Script у script.js).',
     winMsg: (name, house, sec, clicks) =>
       `Чарівник ${name} із гуртожитку ${house} подарував Доббі шкарпетку за ${sec} сек. (кліків: ${clicks})! Тепер Доббі вільний ельф!`, dialogs: [ { text: (name) => `О, добрий чарівнику ${name}! Доббі так радий вас бачити! Злі хазяї заховали єдину шкарпетку Доббі глибоко у Таємній кімнаті серед старого мотлоху...`,
@@ -67,7 +67,7 @@ const translations = {
     winTitle: '“Dobby is free!”',
     btnPlayAgain: 'Play Again 🔄',
     saving: '⏳ Recording your deed in the Hogwarts Ledger...',
-    savedOk: '✅ Your score has been saved to Google Sheets!',
+    savedOk: '✅ Your score has been saved!',
     savedLocal: '⚠️ Saved locally (set your Apps Script URL in script.js).',
     winMsg: (name, house, sec, clicks) =>
       `Wizard ${name} of House${house} gifted Dobby a sock in ${sec}s (${clicks} clicks)! Dobby is a free elf!`,
