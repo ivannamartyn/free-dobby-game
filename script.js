@@ -70,7 +70,7 @@ const translations = {
     savedOk: '✅ Your score has been saved!',
     savedLocal: '⚠️ Saved locally (set your Apps Script URL in script.js).',
     winMsg: (name, house, sec, clicks) =>
-      `Wizard ${name} of House${house} gifted Dobby a sock in ${sec}s (${clicks} clicks)! Dobby is a free elf!`,
+      `Wizard ${name} of House ${house} gifted Dobby a sock in ${sec}s (${clicks} clicks)! Dobby is a free elf!`,
     dialogs: [
       {
         text: (name) => `Oh, kind wizard ${name}! Dobby is so honored to see you! Cruel masters hid Dobby’s only sock deep inside the Chamber of Secrets among old wizard clutter...`,
