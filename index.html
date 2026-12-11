@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Dobby — Find the Sock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="magic-particles"></div>
+
+  <!-- Перемикач мови -->
+  <header class="top-bar">
+    <div class="logo-title" data-i18n="gameTitle">Визволь Доббі</div>
+    <div class="lang-switch">
+      <button id="btn-uk" class="lang-btn active" onclick="setLanguage('uk')">🇺🇦 UA</button>
+      <button id="btn-en" class="lang-btn" onclick="setLanguage('en')">🇬🇧 EN</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ЕКРАН 1: Реєстрація чарівника -->
+    <section id="screen-register" class="card active">
+      <h1 data-i18n="regHeading">Реєстрація Чарівника</h1>
+      <p class="subtitle" data-i18n="regSubtitle">Заповніть пергамент, перш ніж увійти до Таємної кімнати</p>
+      
+      <form id="register-form">
+        <div class="form-group">
+          <label for="firstName" data-i18n="labelFirstName">Ім'я</label>
+          <input type="text" id="firstName" required placeholder="Гаррі / Harry" />
+        </div>
+        <div class="form-group">
+          <label for="lastName" data-i18n="labelLastName">Прізвище</label>
+          <input type="text" id="lastName" required placeholder="Поттер / Potter" />
+        </div>
+        <div class="form-group">
+          <label for="house" data-i18n="labelHouse">Гуртожиток Гоґвортсу</label>
+          <select id="house" required>
+            <option value="" disabled selected data-i18n="selectHouse">Оберіть гуртожиток...</option>
+            <option value="Gryffindor" data-i18n="houseGryffindor">🦁 Ґрифіндор (Gryffindor)</option>
+            <option value="Slytherin" data-i18n="houseSlytherin">🐍 Слизерин (Slytherin)</option>
+            <option value="Ravenclaw" data-i18n="houseRavenclaw">🦅 Рейвенклов (Ravenclaw)</option>
+            <option value="Hufflepuff" data-i18n="houseHufflepuff">🦡 Гафелпаф (Hufflepuff)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-magic" data-i18n="btnStartDialog">Поговорити з Доббі ✨</button>
+      </form>
+    </section>
+
+    <!-- ЕКРАН 2: Інтерактивний діалог "Питання-відповідь" з Доббі -->
+    <section id="screen-dialog" class="card hidden">
+      <div class="dobby-dialog-box">
+        <img src="assets/dobby-sad.jpg" alt="Dobby" class="dobby-avatar" />
+        <div class="dialog-content">
+          <div class="dobby-name">Доббі / Dobby</div>
+          <p id="dobby-speech" class="speech-text"></p>
+          <div id="dialog-options" class="options-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЕКРАН 3: Пошук шкарпетки у Таємній кімнаті -->
+    <section id="screen-game" class="game-wrapper hidden">
+      <div class="game-hud">
+        <div class="hud-dobby">
+          <img id="hud-dobby-img" src="assets/dobby-sad.jpg" alt="Dobby waiting" />
+          <span id="hud-hint" data-i18n="hudHint">Знайдіть заховану шкарпетку серед речей у Таємній кімнаті!</span>
+        </div>
+        <div class="hud-stats">
+          <span>⏱ <b id="timer">0</b>s</span>
+          <span>🔍 <b id="clicks">0</b></span>
+        </div>
+      </div>
+
+      <div class="chamber-stage" id="chamber-stage">
+        <img src="assets/chamber.jpg" alt="Chamber of Secrets" class="chamber-bg" id="chamber-bg" />
+        
+        <!-- Невидима зона кліку поверх намальованої шкарпетки на картинці -->
+        <button id="sock-hotspot" class="sock-hotspot" aria-label="Hidden Sock"></button>
+        
+        <!-- Спрайт шкарпетки для анімації польоту до Доббі -->
+        <img src="assets/sock.png" alt="Flying Sock" id="flying-sock" class="flying-sock hidden" />
+      </div>
+    </section>
+
+    <!-- ЕКРАН 4: Перемога — Доббі вільний! -->
+    <section id="screen-win" class="card hidden win-card">
+      <img src="assets/dobby-free.jpg" alt="Free Dobby" class="dobby-win-img" />
+      <h2 data-i18n="winTitle">«Доббі вільний!»</h2>
+      <p id="win-message" class="win-text"></p>
+      <div id="save-status" class="save-status"></div>
+      <button class="btn-magic" onclick="location.reload()" data-i18n="btnPlayAgain">Зіграти ще раз 🔄</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
