@@ -1,5 +1,5 @@
 // ВСТАВТЕ СЮДИ ВАШ URL З GOOGLE APPS SCRIPT:
-const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec';
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby12Wvi-nD_rv6b-72i_91iDH_PwWfGznekKSo5EuqZod0c4blYGkbVQDtHdNQAyNaI/exec';
 
 // Запасна SVG-шкарпетка на випадок, якщо assets/sock.png не завантажиться
 const FALLBACK_SOCK_SVG =
