@@ -271,16 +271,16 @@ input:focus, select:focus {
 /* Координати захованої шкарпетки в глибині мотлоху зліва */
 .sock-hotspot {
   position: absolute;
-  left: 33%;
-  top: 56%;
-  width: 5.5%;
-  height: 6.5%;
-  transform: rotate(-12deg);
+  left: 25.5%;
+  top: 55.5%;
+  width: 7%;
+  height: 8%;
+  transform: rotate(-15deg);
   background: transparent;
   border: none;
   cursor: pointer;
   border-radius: 40%;
-  z-index: 5;
+  z-index: 20;
 }
 
 .sock-hotspot:hover {
