@@ -268,14 +268,14 @@ input:focus, select:focus {
   user-select: none;
 }
 
-/* Координати шкарпетки на зображенні chamber.jpg (права нижня частина підлоги) */
+/* Координати захованої шкарпетки в глибині мотлоху зліва */
 .sock-hotspot {
   position: absolute;
-  left: 58%;
-  top: 82%;
-  width: 9.5%;
-  height: 11%;
-  transform: rotate(-18deg);
+  left: 33%;
+  top: 56%;
+  width: 5.5%;
+  height: 6.5%;
+  transform: rotate(-12deg);
   background: transparent;
   border: none;
   cursor: pointer;
@@ -284,7 +284,7 @@ input:focus, select:focus {
 }
 
 .sock-hotspot:hover {
-  box-shadow: 0 0 18px rgba(245, 215, 110, 0.45);
+  box-shadow: 0 0 14px rgba(245, 215, 110, 0.35);
 }
 
 /* Анімована шкарпетка */
