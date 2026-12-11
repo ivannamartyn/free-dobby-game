@@ -208,7 +208,7 @@ async function showVictoryScreen(timeSpent) {
   document.getElementById('screen-win').classList.remove('hidden');
 
   const t = translations[currentLang];
-  const fullName = `${player.firstName}${player.lastName}`;
+  const fullName = `${player.firstName} ${player.lastName}`;
   document.getElementById('win-message').textContent = t.winMsg(
     fullName,
     player.house,
